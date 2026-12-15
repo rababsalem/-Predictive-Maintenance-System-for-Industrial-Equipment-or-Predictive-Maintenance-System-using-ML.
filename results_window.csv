@@ -1,0 +1,5 @@
+Window,Model,MAE,RMSE,NASA_Score
+30,RandomForest,12.96,17.87,764.42
+30,XGBoost,11.44,15.43,387.38
+50,RandomForest,10.62,14.31,361.39
+50,XGBoost,10.51,14.49,329.24
